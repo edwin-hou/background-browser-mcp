@@ -54,3 +54,5 @@ The PC must be awake, signed in, and connected to the internet for remote use. R
 The installer does not overwrite your Codex configuration. You can use the direct MCP connection or the optional [local plugin template](plugin/README.md). The repository is source distribution; it is not an OpenAI plugin-store submission.
 
 See [architecture and recovery](docs/architecture.md), [privacy and security](docs/security.md), and [troubleshooting](docs/troubleshooting.md). Start with the local Codex connection before adding remote access.
+
+For the task isolation prototype and its rollout requirements, see [Isolating Background Browser tasks](docs/task-isolation.md).

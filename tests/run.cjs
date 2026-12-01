@@ -21,6 +21,9 @@ const tests = [
   'runtime/gateway/transport-test.mjs',
   'runtime/gateway/account-status-test.mjs',
   'runtime/gateway/local-bridge.test.mjs',
+  'runtime/task-isolation/task-router.test.mjs',
+  'runtime/task-isolation/mcp.integration.test.mjs',
+  'runtime/task-isolation/hidden-companion-driver.test.mjs',
   'scripts/test-setup.cjs',
   'tests/public-release.test.cjs',
 ];
